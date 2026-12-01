@@ -1,0 +1,11 @@
+EDUMATCH ASTURIAS — Fase 1: página de inicio
+
+1. Abre esta carpeta en Visual Studio Code.
+2. Abre index.html en el navegador (o con Live Server).
+3. Puedes probar las pestañas del buscador, el menú del perfil y la adaptación a móviles.
+
+Archivos: index.html (estructura), css/estilos.css (diseño), js/main.js (interacción), img/ (iconos SVG locales).
+
+El buscador prepara una petición GET a estudios.html con los filtros seleccionados.
+Las páginas estudios.html, orientacion.html, calculadora.html, perfil.html y recomendaciones.html se crearán en siguientes fases. Por ahora sus enlaces no tienen destino local implementado. No hay backend, datos de estudios, cuentas ni recomendaciones reales todavía.
+Los enlaces de información académica llevan a portales oficiales externos. El proyecto es independiente de esas instituciones.

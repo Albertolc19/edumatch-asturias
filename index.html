@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduMatch Asturias | Orientación académica</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- Barra superior -->
+    <div id="barraSuperior">
+        <div class="ancho">
+            <span>Portal de orientación académica de Asturias</span>
+            <a href="#informacion">Becas y admisiones</a>
+        </div>
+    </div>
+
+    <!-- Cabecera -->
+    <header>
+        <div class="ancho" id="cabecera">
+
+            <a id="marca" href="index.html">
+                <span id="logo">
+                    <img src="img/universidad.svg" alt="">
+                </span>
+                <span>
+                    <strong>EduMatch</strong>
+                    <small>ASTURIAS</small>
+                </span>
+            </a>
+
+            <nav aria-label="Navegación principal">
+
+                <a id="enlaceInicio" href="index.html" aria-current="page">Inicio</a>
+                <a href="#">Estudios</a>
+                <a href="#">Orientación</a>
+
+                <div id="perfil">
+
+                    <button id="botonPerfil" type="button" aria-expanded="false" aria-controls="menuPerfil">
+                        <span id="avatar">
+                            <img src="img/perfil.svg" alt="">
+                        </span>
+                        Mi perfil
+                        <img id="flecha" src="img/abajo.svg" alt="">
+                    </button>
+
+                    <div id="menuPerfil" hidden>
+                        <strong>Mi cuenta</strong>
+                        <a href="#">Mi perfil</a>
+                        <a href="#">Estudios favoritos</a>
+                        <a href="#">Historial de consultas</a>
+                        <a href="#">Mis recomendaciones</a>
+                        <a href="#">Iniciar sesión</a>
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Buscador principal -->
+        <section id="inicio">
+
+            <div class="ancho">
+
+                <p id="etiqueta">
+                    <span></span>
+                    ORIENTACIÓN ACADÉMICA Y PROFESIONAL
+                </p>
+
+                <h1>
+                    Encuentra tu próximo<br>
+                    <span>paso académico.</span>
+                </h1>
+
+                <p id="introduccion">
+                    Explora la oferta educativa de Asturias, compara estudios
+                    y descubre las opciones que mejor se adaptan a ti.
+                </p>
+
+                <form id="buscador" action="#" method="get" onsubmit="return false;">
+
+                    <div id="pestanas" role="group" aria-label="Tipo de estudio">
+
+                        <button class="seleccionado" type="button" data-tipo="" aria-pressed="true">
+                            Todos los estudios
+                        </button>
+
+                        <button type="button" data-tipo="universidad" aria-pressed="false">
+                            Universidad
+                        </button>
+
+                        <button type="button" data-tipo="fp" aria-pressed="false">
+                            FP
+                        </button>
+
+                    </div>
+
+                    <input type="hidden" name="tipo" id="tipoEstudio" value="">
+
+                    <div>
+
+                        <label for="busqueda">¿Qué te gustaría estudiar?</label>
+
+                        <div id="entradaBusqueda">
+                            <img src="img/buscar.svg" alt="">
+
+                            <input type="search" id="busqueda" name="q"
+                                   placeholder="Ej. Informática, medicina, DAW...">
+                        </div>
+
+                    </div>
+
+                    <div id="filtros">
+
+                        <div>
+                            <label for="localidad">Localidad</label>
+
+                            <select id="localidad" name="localidad">
+                                <option value="">Toda Asturias</option>
+                                <option>Oviedo</option>
+                                <option>Gijón</option>
+                                <option>Mieres</option>
+                                <option>Avilés</option>
+                                <option>Langreo</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="area">Área de estudio</label>
+
+                            <select id="area" name="area">
+                                <option value="">Todas las áreas</option>
+                                <option>Informática</option>
+                                <option>Sanidad</option>
+                                <option>Ingeniería</option>
+                                <option>Economía</option>
+                                <option>Arte y diseño</option>
+                                <option>Educación</option>
+                            </select>
+                        </div>
+
+                        <button class="boton" id="buscar" type="submit">
+                            <img src="img/buscar.svg" alt="">
+                            Buscar estudios
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <div id="populares">
+                    <span>Búsquedas populares:</span>
+                    <a href="#">Informática</a>
+                    <a href="#">Sanidad</a>
+                    <a href="#">Ingeniería</a>
+                    <a href="#">Administración</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Herramientas principales -->
+        <section id="seccionHerramientas" class="seccion blanca">
+
+            <div class="ancho">
+
+                <h2>Planifica tu futuro</h2>
+
+                <p class="subtitulo">
+                    Todas las herramientas que necesitas para tomar tu decisión.
+                </p>
+
+                <div id="herramientas">
+
+                    <a class="tarjeta" href="#">
+
+                        <span class="icono azul">
+                            <img src="img/universidad.svg" alt="">
+                        </span>
+
+                        <h3>Estudios universitarios</h3>
+
+                        <p>Grados, universidades y notas de corte.</p>
+
+                        <span class="enlace">
+                            Consultar <span>→</span>
+                        </span>
+
+                    </a>
+
+                    <a class="tarjeta" href="#">
+
+                        <span class="icono naranja">
+                            <img src="img/fp.svg" alt="">
+                        </span>
+
+                        <h3>Formación Profesional</h3>
+
+                        <p>Ciclos formativos y familias profesionales.</p>
+
+                        <span class="enlace">
+                            Consultar <span>→</span>
+                        </span>
+
+                    </a>
+
+                    <a class="tarjeta" href="#">
+
+                        <span class="icono violeta">
+                            <img src="img/brujula.svg" alt="">
+                        </span>
+
+                        <h3>Test de orientación</h3>
+
+                        <p>Encuentra estudios según tus intereses.</p>
+
+                        <span class="enlace">
+                            Realizar test <span>→</span>
+                        </span>
+
+                    </a>
+
+                    <a class="tarjeta" href="#">
+
+                        <span class="icono pistacho">
+                            <img src="img/calculadora.svg" alt="">
+                        </span>
+
+                        <h3>Calculadora de nota</h3>
+
+                        <p>Calcula tu nota de acceso a los estudios.</p>
+
+                        <span class="enlace">
+                            Calcular nota <span>→</span>
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Áreas de interés -->
+        <section id="seccionAreas" class="seccion">
+
+            <div class="ancho">
+
+                <h2>Explora por áreas de interés</h2>
+
+                <p class="subtitulo">
+                    Descubre opciones relacionadas con lo que más te gusta.
+                </p>
+
+                <div id="areas">
+
+                    <a class="area" href="#">
+                        <span class="icono pistacho">
+                            <img src="img/informatica.svg" alt="">
+                        </span>
+                        Informática
+                    </a>
+
+                    <a class="area" href="#">
+                        <span class="icono" id="iconoSanidad">
+                            <img src="img/sanidad.svg" alt="">
+                        </span>
+                        Sanidad
+                    </a>
+
+                    <a class="area" href="#">
+                        <span class="icono azul">
+                            <img src="img/ingenieria.svg" alt="">
+                        </span>
+                        Ingeniería
+                    </a>
+
+                    <a class="area" href="#">
+                        <span class="icono naranja">
+                            <img src="img/economia.svg" alt="">
+                        </span>
+                        Economía
+                    </a>
+
+                    <a class="area" href="#">
+                        <span class="icono violeta">
+                            <img src="img/arte.svg" alt="">
+                        </span>
+                        Arte y diseño
+                    </a>
+
+                    <a class="area" href="#">
+                        <span class="icono" id="iconoEducacion">
+                            <img src="img/educacion.svg" alt="">
+                        </span>
+                        Educación
+                    </a>
+
+                </div>
+
+                <a id="verTodas" href="#">Ver todas las áreas →</a>
+
+            </div>
+
+        </section>
+
+        <!-- Localidades -->
+        <section id="seccionLocalidades" class="seccion blanca">
+
+            <div class="ancho">
+
+                <h2>¿Dónde quieres estudiar?</h2>
+
+                <p class="subtitulo">
+                    Encuentra centros educativos en Asturias.
+                </p>
+
+                <div id="localidades">
+
+                    <a href="#">
+                        <img src="img/ubicacion.svg" alt="">
+                        Oviedo <span>→</span>
+                    </a>
+
+                    <a href="#">
+                        <img src="img/ubicacion.svg" alt="">
+                        Gijón <span>→</span>
+                    </a>
+
+                    <a href="#">
+                        <img src="img/ubicacion.svg" alt="">
+                        Mieres <span>→</span>
+                    </a>
+
+                    <a href="#">
+                        <img src="img/ubicacion.svg" alt="">
+                        Avilés <span>→</span>
+                    </a>
+
+                    <a href="#">
+                        <img src="img/ubicacion.svg" alt="">
+                        Langreo <span>→</span>
+                    </a>
+
+                    <a href="#">
+                        <img src="img/ubicacion.svg" alt="">
+                        Otras localidades <span>→</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Test de orientación -->
+        <section id="seccionOrientacion" class="seccion">
+
+            <div class="ancho" id="orientacion">
+
+                <div>
+
+                    <h2>¿Todavía no sabes qué estudiar?</h2>
+
+                    <p>
+                        Descubre tus intereses y recibe recomendaciones
+                        adaptadas a tu perfil.
+                    </p>
+
+                    <a class="boton" href="#">
+                        Realizar test de orientación →
+                    </a>
+
+                </div>
+
+                <span id="brujula">
+                    <img src="img/brujula-clara.svg" alt="">
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- Información académica -->
+        <section class="seccion blanca" id="informacion">
+
+            <div class="ancho">
+
+                <h2>Información académica</h2>
+
+                <p class="subtitulo">
+                    Consulta las fuentes oficiales antes de tomar una decisión.
+                </p>
+
+                <div id="listaInformacion">
+
+                    <a href="https://www.educastur.es/">
+
+                        <img src="img/calendario.svg" alt="">
+
+                        <div>
+                            <h3>Admisión y matrícula</h3>
+                            <p>Consulta los requisitos y plazos de acceso en Educastur.</p>
+                        </div>
+
+                        <span>↗</span>
+
+                    </a>
+
+                    <a href="https://www.becaseducacion.gob.es/">
+
+                        <img src="img/becas.svg" alt="">
+
+                        <div>
+                            <h3>Becas y ayudas</h3>
+                            <p>Información oficial sobre ayudas económicas para estudiantes.</p>
+                        </div>
+
+                        <span>↗</span>
+
+                    </a>
+
+                    <a href="https://www.ciencia.gob.es/qedu.html">
+
+                        <img src="img/economia.svg" alt="">
+
+                        <div>
+                            <h3>Notas de corte</h3>
+                            <p>Consulta información sobre estudios universitarios en QEDU.</p>
+                        </div>
+
+                        <span>↗</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+
+        <div class="ancho">
+
+            <div id="pie">
+
+                <div>
+                    <h2>EduMatch Asturias</h2>
+                    <p>Tu futuro. Tus opciones. Tu decisión.</p>
+                </div>
+
+                <div>
+                    <h3>Explorar</h3>
+                    <a href="#">Universidad</a>
+                    <a href="#">Formación Profesional</a>
+                    <a href="#">Orientación académica</a>
+                </div>
+
+                <div>
+                    <h3>Información</h3>
+                    <a href="#informacion">Fuentes de información</a>
+                    <a href="https://www.educastur.es/">Educastur</a>
+                    <a href="https://www.ciencia.gob.es/qedu.html">QEDU</a>
+                </div>
+
+            </div>
+
+            <p id="copyright">
+                © 2026 EduMatch Asturias · Proyecto académico independiente
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
